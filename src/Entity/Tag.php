@@ -5,6 +5,7 @@ namespace App\Entity;
 use App\Repository\TagRepository;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
+use Gedmo\Mapping\Annotation as Gedmo;
 use Doctrine\ORM\Mapping as ORM;
 
 #[ORM\Entity(repositoryClass: TagRepository::class)]
@@ -19,12 +20,13 @@ class Tag
     private ?string $name = null;
 
     #[ORM\Column(length: 255)]
+    #[Gedmo\Slug(fields: ['name'])]
     private ?string $slug = null;
 
     /**
      * @var Collection<int, Recipe>
      */
-    #[ORM\ManyToMany(targetEntity: Recipe::class)]
+    #[ORM\ManyToMany(targetEntity: Recipe::class, mappedBy: 'tags')]
     private Collection $recipes;
 
     public function __construct()
@@ -73,6 +75,7 @@ class Tag
     {
         if (!$this->recipes->contains($recipe)) {
             $this->recipes->add($recipe);
+            $recipe->addTag($this);
         }
 
         return $this;
@@ -80,8 +83,11 @@ class Tag
 
     public function removeRecipe(Recipe $recipe): static
     {
-        $this->recipes->removeElement($recipe);
+        if ($this->recipes->removeElement($recipe)) {
+            $recipe->removeTag($this);
+        }
 
         return $this;
     }
+
 }

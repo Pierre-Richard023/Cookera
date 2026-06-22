@@ -1,0 +1,87 @@
+[
+    {
+        "id": "poulet-colombo",
+        "title": "Poulet colombo",
+        "status": "published",
+        "description": "Un plat parfumé, doux et épicé, servi avec du riz blanc.",
+        "categoryId": "plat",
+        "tagIds": [
+            "antillais",
+            "epice",
+            "poulet",
+            "riz"
+        ],
+        "prepTimeMinutes": 20,
+        "cookTimeMinutes": 45,
+        "servings": 4,
+        "difficulty": "medium"
+    },
+    {
+        "id": "accras-de-morue",
+        "title": "Accras de morue",
+        "status": "published",
+        "description": "Des beignets croustillants parfaits pour l'apéritif.",
+        "categoryId": "aperitif",
+        "tagIds": [
+            "antillais",
+            "aperitif",
+            "friture",
+            "poisson"
+        ],
+        "prepTimeMinutes": 25,
+        "cookTimeMinutes": 10,
+        "servings": 6,
+        "difficulty": "medium"
+    },
+    {
+        "id": "salade-mangue-avocat",
+        "title": "Salade mangue avocat",
+        "status": "draft",
+        "description": "Une entrée fraîche, rapide et colorée.",
+        "categoryId": "entree",
+        "tagIds": [
+            "vegetarien",
+            "rapide",
+            "salade",
+            "frais"
+        ],
+        "prepTimeMinutes": 15,
+        "cookTimeMinutes": 0,
+        "servings": 2,
+        "difficulty": "easy"
+    },
+    {
+        "id": "gratin-de-patates-douces",
+        "title": "Gratin de patates douces",
+        "status": "published",
+        "description": "Un accompagnement fondant et réconfortant.",
+        "categoryId": "accompagnement",
+        "tagIds": [
+            "four",
+            "vegetarien",
+            "cremeux",
+            "legumes"
+        ],
+        "prepTimeMinutes": 20,
+        "cookTimeMinutes": 40,
+        "servings": 4,
+        "difficulty": "easy"
+    },
+    {
+        "id": "flan-coco",
+        "title": "Flan coco",
+        "status": "archived",
+        "description": "Un dessert simple et doux, très apprécié en fin de repas.",
+        "categoryId": "dessert",
+        "tagIds": [
+            "dessert",
+            "coco",
+            "sucre",
+            "four"
+        ],
+        "prepTimeMinutes": 15,
+        "cookTimeMinutes": 45,
+        "servings": 6,
+        "difficulty": "easy"
+    }
+]

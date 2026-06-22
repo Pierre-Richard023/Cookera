@@ -1,0 +1,152 @@
+[
+    {
+        "id": "poulet-colombo-1",
+        "recipeId": "poulet-colombo",
+        "position": 1,
+        "content": "Assaisonner le poulet avec le sel, le poivre et le colombo."
+    },
+    {
+        "id": "poulet-colombo-2",
+        "recipeId": "poulet-colombo",
+        "position": 2,
+        "content": "Faire revenir l'oignon et l'ail dans l'huile."
+    },
+    {
+        "id": "poulet-colombo-3",
+        "recipeId": "poulet-colombo",
+        "position": 3,
+        "content": "Ajouter le poulet et le faire dorer quelques minutes."
+    },
+    {
+        "id": "poulet-colombo-4",
+        "recipeId": "poulet-colombo",
+        "position": 4,
+        "content": "Ajouter le poivron et un peu d'eau puis laisser mijoter."
+    },
+    {
+        "id": "poulet-colombo-5",
+        "recipeId": "poulet-colombo",
+        "position": 5,
+        "content": "Servir chaud avec du riz blanc."
+    },
+    {
+        "id": "accras-de-morue-1",
+        "recipeId": "accras-de-morue",
+        "position": 1,
+        "content": "Dessaler puis émietter la morue."
+    },
+    {
+        "id": "accras-de-morue-2",
+        "recipeId": "accras-de-morue",
+        "position": 2,
+        "content": "Mélanger la farine, l'oeuf, la levure et un peu d'eau."
+    },
+    {
+        "id": "accras-de-morue-3",
+        "recipeId": "accras-de-morue",
+        "position": 3,
+        "content": "Ajouter la morue, l'ail, le persil et la ciboule."
+    },
+    {
+        "id": "accras-de-morue-4",
+        "recipeId": "accras-de-morue",
+        "position": 4,
+        "content": "Chauffer l'huile puis former des petites boules de pâte."
+    },
+    {
+        "id": "accras-de-morue-5",
+        "recipeId": "accras-de-morue",
+        "position": 5,
+        "content": "Faire frire jusqu'à ce qu'elles soient bien dorées."
+    },
+    {
+        "id": "salade-mangue-avocat-1",
+        "recipeId": "salade-mangue-avocat",
+        "position": 1,
+        "content": "Couper la mangue, l'avocat et les tomates en morceaux."
+    },
+    {
+        "id": "salade-mangue-avocat-2",
+        "recipeId": "salade-mangue-avocat",
+        "position": 2,
+        "content": "Mélanger le tout dans un saladier."
+    },
+    {
+        "id": "salade-mangue-avocat-3",
+        "recipeId": "salade-mangue-avocat",
+        "position": 3,
+        "content": "Ajouter le jus de citron vert et l'huile d'olive."
+    },
+    {
+        "id": "salade-mangue-avocat-4",
+        "recipeId": "salade-mangue-avocat",
+        "position": 4,
+        "content": "Assaisonner avec le sel et le poivre."
+    },
+    {
+        "id": "salade-mangue-avocat-5",
+        "recipeId": "salade-mangue-avocat",
+        "position": 5,
+        "content": "Servir bien frais."
+    },
+    {
+        "id": "gratin-de-patates-douces-1",
+        "recipeId": "gratin-de-patates-douces",
+        "position": 1,
+        "content": "Préchauffer le four à 180°C."
+    },
+    {
+        "id": "gratin-de-patates-douces-2",
+        "recipeId": "gratin-de-patates-douces",
+        "position": 2,
+        "content": "Couper les patates douces en rondelles."
+    },
+    {
+        "id": "gratin-de-patates-douces-3",
+        "recipeId": "gratin-de-patates-douces",
+        "position": 3,
+        "content": "Frotter un plat avec l'ail et le beurre."
+    },
+    {
+        "id": "gratin-de-patates-douces-4",
+        "recipeId": "gratin-de-patates-douces",
+        "position": 4,
+        "content": "Alterner patates douces, crème et fromage dans le plat."
+    },
+    {
+        "id": "gratin-de-patates-douces-5",
+        "recipeId": "gratin-de-patates-douces",
+        "position": 5,
+        "content": "Cuire jusqu'à ce que le dessus soit bien gratiné."
+    },
+    {
+        "id": "flan-coco-1",
+        "recipeId": "flan-coco",
+        "position": 1,
+        "content": "Préchauffer le four à 180°C."
+    },
+    {
+        "id": "flan-coco-2",
+        "recipeId": "flan-coco",
+        "position": 2,
+        "content": "Mélanger les oeufs, le lait, le lait concentré, la coco et la vanille."
+    },
+    {
+        "id": "flan-coco-3",
+        "recipeId": "flan-coco",
+        "position": 3,
+        "content": "Verser le caramel dans le moule."
+    },
+    {
+        "id": "flan-coco-4",
+        "recipeId": "flan-coco",
+        "position": 4,
+        "content": "Ajouter la préparation dans le moule."
+    },
+    {
+        "id": "flan-coco-5",
+        "recipeId": "flan-coco",
+        "position": 5,
+        "content": "Cuire au bain-marie jusqu'à ce que le flan soit pris."
+    }
+]

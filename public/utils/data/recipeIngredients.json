@@ -1,0 +1,240 @@
+[
+    {
+        "id": "poulet-colombo-poulet",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "poulet",
+        "quantity": 4,
+        "unit": "cuisses"
+    },
+    {
+        "id": "poulet-colombo-riz",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "riz",
+        "quantity": 300,
+        "unit": "g"
+    },
+    {
+        "id": "poulet-colombo-oignon",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "oignon",
+        "quantity": 1,
+        "unit": "piece"
+    },
+    {
+        "id": "poulet-colombo-ail",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+    },
+    {
+        "id": "poulet-colombo-poivron",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "poivron",
+        "quantity": 1,
+        "unit": "piece"
+    },
+    {
+        "id": "poulet-colombo-huile",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "huile",
+        "quantity": 2,
+        "unit": "c. a soupe"
+    },
+    {
+        "id": "poulet-colombo-colombo",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "colombo",
+        "quantity": 2,
+        "unit": "c. a soupe"
+    },
+    {
+        "id": "poulet-colombo-sel",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "sel",
+        "quantity": 1,
+        "unit": "c. a cafe"
+    },
+    {
+        "id": "poulet-colombo-poivre",
+        "recipeId": "poulet-colombo",
+        "ingredientId": "poivre",
+        "quantity": 1,
+        "unit": "pincee"
+    },
+    {
+        "id": "accras-de-morue-morue",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "morue",
+        "quantity": 300,
+        "unit": "g"
+    },
+    {
+        "id": "accras-de-morue-farine",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "farine",
+        "quantity": 200,
+        "unit": "g"
+    },
+    {
+        "id": "accras-de-morue-oeuf",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "oeuf",
+        "quantity": 1,
+        "unit": "piece"
+    },
+    {
+        "id": "accras-de-morue-ail",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "ail",
+        "quantity": 1,
+        "unit": "gousse"
+    },
+    {
+        "id": "accras-de-morue-persil",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "persil",
+        "quantity": 10,
+        "unit": "g"
+    },
+    {
+        "id": "accras-de-morue-ciboule",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "ciboule",
+        "quantity": 2,
+        "unit": "tiges"
+    },
+    {
+        "id": "accras-de-morue-levure",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "levure",
+        "quantity": 1,
+        "unit": "c. a cafe"
+    },
+    {
+        "id": "accras-de-morue-huile",
+        "recipeId": "accras-de-morue",
+        "ingredientId": "huile",
+        "quantity": 1,
+        "unit": "l"
+    },
+    {
+        "id": "salade-mangue-avocat-mangue",
+        "recipeId": "salade-mangue-avocat",
+        "ingredientId": "mangue",
+        "quantity": 1,
+        "unit": "piece"
+    },
+    {
+        "id": "salade-mangue-avocat-avocat",
+        "recipeId": "salade-mangue-avocat",
+        "ingredientId": "avocat",
+        "quantity": 1,
+        "unit": "piece"
+    },
+    {
+        "id": "salade-mangue-avocat-tomate",
+        "recipeId": "salade-mangue-avocat",
+        "ingredientId": "tomate",
+        "quantity": 2,
+        "unit": "pieces"
+    },
+    {
+        "id": "salade-mangue-avocat-citron-vert",
+        "recipeId": "salade-mangue-avocat",
+        "ingredientId": "citron-vert",
+        "quantity": 1,
+        "unit": "piece"
+    },
+    {
+        "id": "salade-mangue-avocat-huile-olive",
+        "recipeId": "salade-mangue-avocat",
+        "ingredientId": "huile-olive",
+        "quantity": 1,
+        "unit": "c. a soupe"
+    },
+    {
+        "id": "gratin-de-patates-douces-patate-douce",
+        "recipeId": "gratin-de-patates-douces",
+        "ingredientId": "patate-douce",
+        "quantity": 3,
+        "unit": "pieces"
+    },
+    {
+        "id": "gratin-de-patates-douces-creme",
+        "recipeId": "gratin-de-patates-douces",
+        "ingredientId": "creme",
+        "quantity": 25,
+        "unit": "cl"
+    },
+    {
+        "id": "gratin-de-patates-douces-fromage-rape",
+        "recipeId": "gratin-de-patates-douces",
+        "ingredientId": "fromage-rape",
+        "quantity": 80,
+        "unit": "g"
+    },
+    {
+        "id": "gratin-de-patates-douces-ail",
+        "recipeId": "gratin-de-patates-douces",
+        "ingredientId": "ail",
+        "quantity": 1,
+        "unit": "gousse"
+    },
+    {
+        "id": "gratin-de-patates-douces-beurre",
+        "recipeId": "gratin-de-patates-douces",
+        "ingredientId": "beurre",
+        "quantity": 20,
+        "unit": "g"
+    },
+    {
+        "id": "flan-coco-lait-concentre",
+        "recipeId": "flan-coco",
+        "ingredientId": "lait-concentre",
+        "quantity": 1,
+        "unit": "boite"
+    },
+    {
+        "id": "flan-coco-lait",
+        "recipeId": "flan-coco",
+        "ingredientId": "lait",
+        "quantity": 400,
+        "unit": "ml"
+    },
+    {
+        "id": "flan-coco-oeuf",
+        "recipeId": "flan-coco",
+        "ingredientId": "oeuf",
+        "quantity": 3,
+        "unit": "pieces"
+    },
+    {
+        "id": "flan-coco-coco-rapee",
+        "recipeId": "flan-coco",
+        "ingredientId": "coco-rapee",
+        "quantity": 100,
+        "unit": "g"
+    },
+    {
+        "id": "flan-coco-sucre",
+        "recipeId": "flan-coco",
+        "ingredientId": "sucre",
+        "quantity": 80,
+        "unit": "g"
+    },
+    {
+        "id": "flan-coco-vanille",
+        "recipeId": "flan-coco",
+        "ingredientId": "vanille",
+        "quantity": 1,
+        "unit": "c. a cafe"
+    },
+    {
+        "id": "flan-coco-caramel",
+        "recipeId": "flan-coco",
+        "ingredientId": "caramel",
+        "quantity": 3,
+        "unit": "c. a soupe"
+    }
+]

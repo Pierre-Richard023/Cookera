@@ -1,0 +1,126 @@
+[
+    {
+        "id": "poulet",
+        "name": "Poulet"
+    },
+    {
+        "id": "riz",
+        "name": "Riz"
+    },
+    {
+        "id": "oignon",
+        "name": "Oignon"
+    },
+    {
+        "id": "ail",
+        "name": "Ail"
+    },
+    {
+        "id": "poivron",
+        "name": "Poivron"
+    },
+    {
+        "id": "huile",
+        "name": "Huile"
+    },
+    {
+        "id": "colombo",
+        "name": "Colombo"
+    },
+    {
+        "id": "sel",
+        "name": "Sel"
+    },
+    {
+        "id": "poivre",
+        "name": "Poivre"
+    },
+    {
+        "id": "morue",
+        "name": "Morue"
+    },
+    {
+        "id": "farine",
+        "name": "Farine"
+    },
+    {
+        "id": "oeuf",
+        "name": "Oeuf"
+    },
+    {
+        "id": "persil",
+        "name": "Persil"
+    },
+    {
+        "id": "ciboule",
+        "name": "Ciboule"
+    },
+    {
+        "id": "levure",
+        "name": "Levure"
+    },
+    {
+        "id": "mangue",
+        "name": "Mangue"
+    },
+    {
+        "id": "avocat",
+        "name": "Avocat"
+    },
+    {
+        "id": "tomate",
+        "name": "Tomate"
+    },
+    {
+        "id": "citron-vert",
+        "name": "Citron vert"
+    },
+    {
+        "id": "huile-olive",
+        "name": "Huile d'olive"
+    },
+    {
+        "id": "patate-douce",
+        "name": "Patate douce"
+    },
+    {
+        "id": "creme",
+        "name": "Crème"
+    },
+    {
+        "id": "fromage-rape",
+        "name": "Fromage râpé"
+    },
+    {
+        "id": "beurre",
+        "name": "Beurre"
+    },
+    {
+        "id": "noix-muscade",
+        "name": "Noix de muscade"
+    },
+    {
+        "id": "lait-concentre",
+        "name": "Lait concentré"
+    },
+    {
+        "id": "lait",
+        "name": "Lait"
+    },
+    {
+        "id": "coco-rapee",
+        "name": "Noix de coco râpée"
+    },
+    {
+        "id": "sucre",
+        "name": "Sucre"
+    },
+    {
+        "id": "vanille",
+        "name": "Vanille"
+    },
+    {
+        "id": "caramel",
+        "name": "Caramel"
+    }
+]

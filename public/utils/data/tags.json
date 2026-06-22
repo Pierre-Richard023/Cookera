@@ -1,0 +1,70 @@
+[
+    {
+        "id": "antillais",
+        "name": "Antillais"
+    },
+    {
+        "id": "epice",
+        "name": "Épicé"
+    },
+    {
+        "id": "poulet",
+        "name": "Poulet"
+    },
+    {
+        "id": "riz",
+        "name": "Riz"
+    },
+    {
+        "id": "aperitif",
+        "name": "Apéritif"
+    },
+    {
+        "id": "friture",
+        "name": "Friture"
+    },
+    {
+        "id": "poisson",
+        "name": "Poisson"
+    },
+    {
+        "id": "vegetarien",
+        "name": "Végétarien"
+    },
+    {
+        "id": "rapide",
+        "name": "Rapide"
+    },
+    {
+        "id": "salade",
+        "name": "Salade"
+    },
+    {
+        "id": "frais",
+        "name": "Frais"
+    },
+    {
+        "id": "four",
+        "name": "Four"
+    },
+    {
+        "id": "cremeux",
+        "name": "Crémeux"
+    },
+    {
+        "id": "legumes",
+        "name": "Légumes"
+    },
+    {
+        "id": "dessert",
+        "name": "Dessert"
+    },
+    {
+        "id": "coco",
+        "name": "Coco"
+    },
+    {
+        "id": "sucre",
+        "name": "Sucré"
+    }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "id": "entree",
+        "name": "Entrée",
+        "parent": null
+    },
+    {
+        "id": "plat",
+        "name": "Plat",
+        "parent": null
+    },
+    {
+        "id": "dessert",
+        "name": "Dessert",
+        "parent": null
+    },
+    {
+        "id": "boisson",
+        "name": "Boisson",
+        "parent": null
+    },
+    {
+        "id": "aperitif",
+        "name": "Apéritif",
+        "parent": null
+    },
+    {
+        "id": "accompagnement",
+        "name": "Accompagnement",
+        "parent": null
+    },
+    {
+        "id": "salades",
+        "name": "Salades",
+        "parent": "entree"
+    },
+    {
+        "id": "soupes",
+        "name": "Soupes",
+        "parent": "entree"
+    },
+    {
+        "id": "viandes",
+        "name": "Viandes",
+        "parent": "plat"
+    },
+    {
+        "id": "poissons",
+        "name": "Poissons",
+        "parent": "plat"
+    }
+]

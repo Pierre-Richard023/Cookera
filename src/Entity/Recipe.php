@@ -7,6 +7,8 @@ use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
+use Gedmo\Mapping\Annotation as Gedmo;
+
 
 #[ORM\Entity(repositoryClass: RecipeRepository::class)]
 class Recipe
@@ -19,6 +21,7 @@ class Recipe
     #[ORM\Column(length: 255)]
     private ?string $title = null;
 
+    #[Gedmo\Slug(fields: ['title', 'id'], separator: '-')]
     #[ORM\Column(length: 255)]
     private ?string $slug = null;
 
@@ -38,9 +41,11 @@ class Recipe
     private ?string $difficulty = null;
 
     #[ORM\Column]
+    #[Gedmo\Timestampable]
     private ?\DateTimeImmutable $createdAt = null;
 
     #[ORM\Column]
+    #[Gedmo\Timestampable]
     private ?\DateTimeImmutable $updatedAt = null;
 
     #[ORM\Column(length: 255)]
@@ -68,11 +73,18 @@ class Recipe
     #[ORM\OneToMany(targetEntity: Rating::class, mappedBy: 'recipe', orphanRemoval: true)]
     private Collection $ratings;
 
+    /**
+     * @var Collection<int, Tag>
+     */
+    #[ORM\ManyToMany(targetEntity: Tag::class, inversedBy: 'recipes')]
+    private Collection $tags;
+
     public function __construct()
     {
         $this->recipeIngredients = new ArrayCollection();
         $this->steps = new ArrayCollection();
         $this->ratings = new ArrayCollection();
+        $this->tags = new ArrayCollection();
     }
 
     public function getId(): ?int
@@ -298,6 +310,30 @@ class Recipe
                 $rating->setRecipe(null);
             }
         }
+
+        return $this;
+    }
+
+    /**
+     * @return Collection<int, Tag>
+     */
+    public function getTags(): Collection
+    {
+        return $this->tags;
+    }
+
+    public function addTag(Tag $tag): static
+    {
+        if (!$this->tags->contains($tag)) {
+            $this->tags->add($tag);
+        }
+
+        return $this;
+    }
+
+    public function removeTag(Tag $tag): static
+    {
+        $this->tags->removeElement($tag);
 
         return $this;
     }
